@@ -1,0 +1,22 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Variaveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Dados locais do Mongo/Docker (caso sejam montados por volume local)
+data/
+mongo-data/
+dump/
+
+# Arquivo de override local do Docker
+docker-compose.override.yml

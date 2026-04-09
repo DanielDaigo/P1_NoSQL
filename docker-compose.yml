@@ -1,0 +1,7 @@
+services:
+  db-escola:
+    image: mongo:latest
+    container_name: mongodb_prova
+    ports:
+     - "27020:27017"
+    restart: always
